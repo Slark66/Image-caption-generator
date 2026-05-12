@@ -1,0 +1,8 @@
+# Image Caption Generator
+
+Deep learning image captioning project using CNN + LSTM.
+
+## Features
+- Generates captions from images
+- Built using TensorFlow/Keras
+- Trained in Google Colabs
